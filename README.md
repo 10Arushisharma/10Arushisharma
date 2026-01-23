@@ -1,13 +1,34 @@
 <h1 align="center">Hi 👋, I'm ARUSHI SHARMA</h1>
-<h3 align="center">A passionate Software developer</h3>
+<h3 align="center">💻 Software Engineering enthusiast</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=10arushisharma" alt="10arushisharma" /></a> </p>
 
-- 📫 reach me out: **10arushisharma@gmail.com**
+💬 ABOUT ME:   
+Enthusiast with a strong foundation in Data Structures & Algorithms and a growing interest in building scalable backend systems
+
+📚 Currently focused on       
+Core Computer Science fundamentals (OOP, OS, DBMS, CN)       
+Writing clean, maintainable, production-ready code
+
+🚀 What I’m working towards      
+Becoming a high-impact Software Development Engineer       
+Building real-world, end-to-end systems        
+Contributing consistently to open-source projects        
+
+🛠 Tech Stack       
+Languages: Cpp,Java, JavaScript       
+Backend: Spring Boot, REST APIs        
+Frontend: React        
+Databases: MongoDB, SQL        
+Tools: Git, GitHub       
+
+📈 Highlights        
+Strong problem-solving mindset          
+Hands-on experience with full-stack and backend-focused projects            
+Passionate about learning system design and scalable architectures.               
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/arushi sharma" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="arushi sharma" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/https://www.linkedin.com/in/arushi-sharma-882688272/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/arushi-sharma-882688272/" height="30" width="40" /></a>
 <a href="https://kaggle.com/arushisharma10" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="arushisharma10" height="30" width="40" /></a>
 </p>
 
