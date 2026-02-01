@@ -15,10 +15,10 @@ Building real-world, end-to-end systems
 Contributing consistently to open-source projects        
 
 🛠 Tech Stack       
-Languages: Cpp,Java, JavaScript       
+Languages: C++,Java, JavaScript       
 Backend: Spring Boot, REST APIs        
 Frontend: React        
-Databases: MongoDB, SQL        
+Databases: MongoDB, SQL, Hibernate        
 Tools: Git, GitHub       
 
 📈 Highlights        
@@ -29,7 +29,7 @@ Passionate about learning system design and scalable architectures.
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://linkedin.com/in/https://www.linkedin.com/in/arushi-sharma-882688272/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/arushi-sharma-882688272/" height="30" width="40" /></a>
-<a href="https://kaggle.com/arushisharma10" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="arushisharma10" height="30" width="40" /></a>
+<a href="10arushisharma@gmail.com" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/gmail.svg" alt="10arushisharma@gmail.com" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
