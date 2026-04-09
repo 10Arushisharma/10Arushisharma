@@ -2,7 +2,7 @@
 
 ###
 
-<h3 align="center">💻 Software Engineering enthusiast</h3>
+<h3 align="center">💻 Software and AI/ML enthusiast</h3>
 
 ###
 
@@ -10,7 +10,8 @@
 
 ###
 
-<p align="left">💬 ABOUT ME:<br>Enthusiast with a strong foundation in Data Structures & Algorithms and a growing interest in building scalable backend systems<br><br>📚 Currently focused on<br>Core Computer Science fundamentals (OOP, OS, DBMS, CN)<br>Writing clean, maintainable, production-ready code<br><br>🚀 What I’m working towards<br>Becoming a high-impact Software Development Engineer<br>Building real-world, end-to-end systems<br>Contributing consistently to open-source projects<br><br>🛠 Tech Stack<br>Languages: C++,Java, JavaScript<br>Backend: Spring Boot, REST APIs<br>Frontend: React<br>Databases: MongoDB, SQL, Hibernate<br>Tools: Git, GitHub<br><br>📈 Highlights<br>Strong problem-solving mindset<br>Hands-on experience with full-stack and backend-focused projects</p>
+<p align="left">💬 ABOUT ME:<br>Enthusiast with a strong foundation in Data Structures & Algorithms and AI/ML along with growing interest in building scalable backend systems<br><br>📚 Currently focused on<br>Core Computer Science fundamentals (OOP, OS, DBMS, CN, CD)<br>Writing clean, maintainable, production-ready code<br><br>🚀 What I’m working towards<br>Becoming a high-impact Software Development Engineer<br>Building real-world, end-to-end systems<br>Contributing consistently to open-source projects<br><br>🛠 Tech Stack<br>Languages: C++,Java, Python, JavaScript<br>Backend: Spring Boot, REST APIs, Flask<br>Frontend: React<br>Databases: MongoDB, SQL, Hibernate<br>Tools: Git, GitHub<br><br>📈 Highlights<br>Strong problem-solving mindset<br>Hands-on experience in AI/ML pipelines, REST APIs, and cloud 
+deployment.</p>
 
 ###
 
