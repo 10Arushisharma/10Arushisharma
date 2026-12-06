@@ -4,11 +4,11 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:09090B,50:312E81,100:06B6D4&text=Arushi%20Sharma&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineer%20%7C%20AI%2FML%20Engineer%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=16" width="100%" />
 
-<a href="(https://my-portfolio-gilt-beta-35.vercel.app/)">
+<a href="https://my-portfolio-gilt-beta-35.vercel.app/">
   <img src="https://img.shields.io/badge/🌐_EXPLORE_MY_PORTFOLIO-Visit%20Website-6366F1?style=for-the-badge" />
 </a>
 
-<a href="(https://www.linkedin.com/in/arushi-sharma-882688272/)">
+<a href="https://www.linkedin.com/in/arushi-sharma-882688272/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
