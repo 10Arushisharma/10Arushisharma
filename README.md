@@ -172,7 +172,7 @@ An intelligent resume analysis and matching platform.
 <tr>
 <td width="50%" valign="top">
 
-### 🎮 PractiLearn AI
+### 🎮 LearNova
 
 **Gamified AI Learning Platform**
 
